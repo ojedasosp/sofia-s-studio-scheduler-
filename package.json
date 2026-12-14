@@ -27,7 +27,6 @@
 	},
 	"scripts": {
 		"dev": "vite dev",
-		"build": "vite build && pnpm run prepack",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"prepack": "svelte-kit sync && svelte-package && publint",
