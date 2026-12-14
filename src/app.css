@@ -1,0 +1,64 @@
+:root {
+	color-scheme: light;
+	--bg: #f7f3ec;
+	--surface: #fffdf9;
+	--text: #2b2620;
+	--muted: #857b6f;
+	--gold: #8c6a1c;
+	--gold-soft: #d8c49a;
+	--accent: #5f6f52;
+	--error: #9c3b2e;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family:
+		system-ui,
+		-apple-system,
+		'Segoe UI',
+		sans-serif;
+	line-height: 1.5;
+}
+
+h1 {
+	border-bottom: 1px solid var(--gold-soft);
+	padding-bottom: 0.5rem;
+	margin-bottom: 1rem;
+}
+
+a {
+	color: var(--gold);
+}
+
+button {
+	font: inherit;
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--gold);
+	border-radius: 0.375rem;
+	background: var(--gold);
+	color: #fff;
+	cursor: pointer;
+}
+
+button:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+input,
+select {
+	font: inherit;
+	color: var(--text);
+	background: var(--surface);
+	border: 1px solid var(--gold-soft);
+	border-radius: 0.375rem;
+	padding: 0.4rem 0.6rem;
+}
+
+input:focus,
+select:focus {
+	outline: 2px solid var(--accent);
+	outline-offset: 1px;
+}
